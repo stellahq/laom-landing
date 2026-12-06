@@ -10,6 +10,7 @@ import Layout from '~/layouts/Layout.astro'
 import { laboNavEn as navLinks } from '~/data/laboNav'
 import HeroCenter from '~/components/laom/sections/HeroCenter.astro'
 import Statement from '~/components/laom/sections/Statement.astro'
+import SectionHead from '~/components/laom/sections/SectionHead.astro'
 import HabitatsSection from '~/components/laom/sections/HabitatsSection.astro'
 import AudienceCards from '~/components/laom/sections/AudienceCards.astro'
 import MediaText from '~/components/laom/sections/MediaText.astro'
@@ -75,6 +76,31 @@ const L = (n: string) => `/images/laom/${n}.webp`
       text="Six nights in a room, a tipi or the apartment, eighteen homemade meals, a movement class every morning (yoga, MovNat, dance), a quiet place to work, workshops and evenings under the stars. You arrive with your laptop and your suitcase, we take care of the rest."
       ctaText="See the program" ctaHref="/en/coliving/" />
   </div>
+
+  <!-- 3bis. LE MANIFESTE — ce en quoi on croit (traduction fidèle du texte d'Amandine, LaomLetter #13) -->
+  <section animate-fade-in-up class="opacity-0 bg-[#412F1F] py-24 md:py-32">
+    <div class="max-w-2xl mx-auto px-6 md:px-10">
+      <SectionHead align="center" light={true} eyebrow="Manifesto" title="What we" accent="believe in." size="text-4xl md:text-5xl xl:text-6xl" />
+      <div class="mt-12 space-y-6 text-lg leading-relaxed text-[#F2EBDB]/80 [&_strong]:text-[#F2EBDB] [&_strong]:font-semibold">
+        <p>The economy we’ve known for decades is bound to disappear.</p>
+        <p>In short: it <strong>takes from the earth, divides us, pulls us off our axis</strong>, away from what is good for us and for the living world.</p>
+        <p>And we’ve ended up applying it to ourselves: <strong>we treat ourselves like a resource to be exploited!</strong></p>
+        <p><strong>The result:</strong> we end up depressed, burnt out and/or in an existential crisis (or all of that at once)</p>
+        <p>By drawing and drawing without ever nourishing, we end up exhausting the very essence of what keeps us alive.</p>
+        <p>Soil that is farmed without renewing its fertility ends up depleted.<br />A team that is always asked for more, without nourishing relationships, creativity and meaning, ends up running out of breath.<br />And a human who gives, produces and performs without taking the time to connect to their alignment and to something greater than themselves ends up exhausted.</p>
+        <p>What if we took a little more inspiration from the living world? A forest grows, produces, nourishes and regenerates itself all the time. It is all part of one and the same movement. It follows cycles, it holds different ecosystems.</p>
+        <p>That is the logic we try to embody at LAOM, on three levels:</p>
+        <ul class="space-y-5 list-disc pl-6 marker:text-[#F2EBDB]/50">
+          <li><strong>The earth</strong>: living differently. Building with natural materials, as local as possible (like straw from just down the road), growing food while nourishing the soil, preserving biodiversity. Seeing each of our interventions as an opportunity to enrich the living world rather than deplete it.</li>
+          <li><strong>Humans</strong>: creating living conditions that allow us to fully flourish. Nourishing our vitality, our creativity, the quality of our relationships, our connection to ourselves, to others and to nature. Making our energy a wealth to cultivate rather than a resource to exploit.</li>
+          <li><strong>The economy</strong>: reconciling prosperity and quality of life. Creating wealth without sacrificing our time, our health or our relationships. Making entrepreneurship, money and technology levers in service of our freedom and of the flourishing of the living world, rather than the other way around.</li>
+        </ul>
+        <p>What we truly want to carry with LAOM is to contribute to this transition: <strong>moving from an economy of extraction to an economy of regeneration.</strong></p>
+        <p>An economy in which human, economic and ecological prosperity nourish one another. In which the more we create, the more we enrich the living world, within us and around us.</p>
+        <p>And LAOM is our way of experimenting with, embodying and making tangible this vision of the world.</p>
+      </div>
+    </div>
+  </section>
 
   <!-- 4. LES FONDATEURS & LA CONVICTION — qui & pourquoi (→ Notre histoire) -->
   <div animate-fade-in-up class="opacity-0">
