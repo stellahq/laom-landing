@@ -10,6 +10,8 @@ import Layout from '~/layouts/Layout.astro'
 import { laboNavEn as navLinks } from '~/data/laboNav'
 import HeroCenter from '~/components/laom/sections/HeroCenter.astro'
 import Statement from '~/components/laom/sections/Statement.astro'
+import SectionHead from '~/components/laom/sections/SectionHead.astro'
+import Pill from '~/components/laom/Pill.astro'
 import HabitatsSection from '~/components/laom/sections/HabitatsSection.astro'
 import AudienceCards from '~/components/laom/sections/AudienceCards.astro'
 import MediaText from '~/components/laom/sections/MediaText.astro'
@@ -75,6 +77,19 @@ const L = (n: string) => `/images/laom/${n}.webp`
       text="Six nights in a room, a tipi or the apartment, eighteen homemade meals, a movement class every morning (yoga, MovNat, dance), a quiet place to work, workshops and evenings under the stars. You arrive with your laptop and your suitcase, we take care of the rest."
       ctaText="See the program" ctaHref="/en/coliving/" />
   </div>
+
+  <!-- 3bis. LE MANIFESTE — version courte : phrases d'Amandine reprises telles quelles (traduction) → page manifeste -->
+  <section animate-fade-in-up class="opacity-0 bg-[#412F1F] py-24 md:py-32">
+    <div class="max-w-2xl mx-auto px-6 md:px-10 text-center">
+      <SectionHead align="center" light={true} eyebrow="Manifesto" title="What we" accent="believe in." size="text-4xl md:text-5xl xl:text-6xl" />
+      <div class="mt-10 space-y-6 text-lg leading-relaxed text-[#F2EBDB]/80 [&_strong]:text-[#F2EBDB] [&_strong]:font-semibold">
+        <p>The economy we’ve known for decades is bound to disappear.</p>
+        <p>In short: it <strong>takes from the earth, divides us, pulls us off our axis</strong>, away from what is good for us and for the living world.</p>
+        <p>What we truly want to carry with LAOM is to contribute to this transition: <strong>moving from an economy of extraction to an economy of regeneration.</strong></p>
+      </div>
+      <div class="mt-10"><Pill href="/en/manifeste/" variant="light">Read the manifesto</Pill></div>
+    </div>
+  </section>
 
   <!-- 4. LES FONDATEURS & LA CONVICTION — qui & pourquoi (→ Notre histoire) -->
   <div animate-fade-in-up class="opacity-0">

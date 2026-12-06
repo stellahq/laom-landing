@@ -1,4 +1,58 @@
 ---
-// Ancienne page (offre passée ou en pause) : redirige vers l'accueil.
-return Astro.redirect('/', 301)
+// MANIFESTE — ce en quoi on croit. Texte d'Amandine (LaomLetter #13),
+// repris en entier et tel quel. La home en montre une version courte.
+import Layout from '~/layouts/Layout.astro'
+import { laboNav as navLinks } from '~/data/laboNav'
+import PageHeader from '~/components/laom/PageHeader.astro'
+import CtaImage from '~/components/laom/sections/CtaImage.astro'
+import StickyCta from '~/components/laom/StickyCta.astro'
+import SiteFooter from '~/components/laom/SiteFooter.astro'
+
+const L = (n: string) => `/images/laom/${n}.webp`
 ---
+
+<Layout title="LAOM — Manifeste : de l'extraction à la régénération" description="Ce en quoi on croit à LAOM : passer d'une économie de l'extraction à une économie de la régénération, pour la terre, les humains et l'économie." hideChrome={true}>
+
+  <PageHeader
+    img={L('laomletter/laomletter13-1')}
+    navLinks={navLinks} navCta="Réserver ma place" navCtaHref="/reserver/" logoHref="/"
+    crumbs={[{ label: 'Accueil', href: '/' }, { label: 'Manifeste' }]}
+    title="Ce en quoi on croit."
+    subtitle="De l’extraction à la régénération." />
+
+  <section class="bg-[#FBF6EA] py-20 md:py-28">
+    <div class="max-w-2xl mx-auto px-6 md:px-10">
+      <div class="space-y-6 text-lg md:text-xl leading-relaxed text-[#1D1B18]/80 [&_strong]:text-[#1D1B18] [&_strong]:font-semibold">
+        <p>L'économie qu'on connaît depuis des décennies est vouée à disparaitre.</p>
+        <p>En gros : elle <strong>prend à la terre, nous divise, nous sort de notre axe</strong>, de ce qui est bon pour nous et pour le vivant.</p>
+        <p>Et on a fini par se l'appliquer à nous-mêmes : <strong>on se traite comme une ressource à exploiter !</strong></p>
+        <p><strong>Résultat :</strong> on termine déprimés, en burn out et/ou en crise existentielle (ou tout ça à la fois)</p>
+        <p>À force de puiser sans jamais nourrir, on finit par épuiser l'essence même de ce qui nous fait vivre.</p>
+        <p>Un sol qu’on cultive sans renouveler sa fertilité finit par s’appauvrir.<br />Une équipe à qui l’on demande toujours plus sans nourrir les relations, la créativité et le sens finit par s’essouffler.<br />Et un humain qui donne, produit et performe sans prendre le temps de connecter à son alignement et à quelque chose de plus grand que lui finit par s’épuiser.</p>
+        <p>Et si on s’inspirait un peu plus du vivant ? Une forêt grandit, produit, nourrit et se régénère en permanence. Tout cela fait partie d’un même mouvement. Elle suit des cycles, elle a différents écosystèmes.</p>
+        <p>C’est cette logique qu’on cherche à incarner à LAOM, à trois niveaux :</p>
+        <ul class="space-y-5 list-disc pl-6 marker:text-[#412F1F]/50">
+          <li><strong>La terre</strong> : habiter autrement. Construire avec des matériaux naturels, locaux autant que possible (comme la paille du coin), cultiver en nourrissant les sols, préserver la biodiversité. Penser nos interventions comme une opportunité d’enrichir le vivant plutôt que de l’appauvrir.</li>
+          <li><strong>Les humains</strong> : créer des conditions de vie qui nous permettent de nous épanouir pleinement. Nourrir notre vitalité, notre créativité, la qualité de nos relations, notre connexion à nous-mêmes, aux autres et à la nature. Faire de notre énergie une richesse à cultiver plutôt qu’une ressource à exploiter.</li>
+          <li><strong>L’économie</strong> : réconcilier prospérité et qualité de vie. Créer de la richesse sans sacrifier notre temps, notre santé ou nos relations. Faire de l’entrepreneuriat, de l’argent, et de la technologie des leviers au service de notre liberté et de l’épanouissement du vivant, plutôt que l’inverse.</li>
+        </ul>
+        <p>La véritable envie qu’on porte avec LAOM, c’est de contribuer à cette transition : <strong>passer d’une économie de l’extraction à une économie de la régénération.</strong></p>
+        <p>Une économie dans laquelle la prospérité humaine, économique et écologique se nourrissent mutuellement. Dans laquelle plus on crée, plus on enrichit le vivant en nous et à l'extérieur de nous.</p>
+        <p>Et LAOM, c’est notre manière d’expérimenter, d’incarner et de rendre tangible cette vision du monde.</p>
+      </div>
+    </div>
+  </section>
+
+  <div animate-fade-in-up class="opacity-0">
+    <CtaImage img={L('collectif-la-margue-laomletter')}
+      eyebrow="Nous rejoindre"
+      title="Le mieux," accent="c’est de venir vivre une semaine avec nous."
+      subtitle="Une semaine suffit pour sentir le lieu. Viens, et fais-toi ton avis."
+      primaryText="Découvrir le coliving" primaryHref="/coliving/"
+      secondaryText="ou réserver ma place" secondaryHref="/reserver/" />
+  </div>
+
+  <SiteFooter />
+
+  <StickyCta text="Réserver ma place" href="/reserver/" />
+</Layout>
