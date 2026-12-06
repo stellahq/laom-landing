@@ -10,6 +10,7 @@ import { laboNav as navLinks } from '~/data/laboNav'
 import HeroCenter from '~/components/laom/sections/HeroCenter.astro'
 import Statement from '~/components/laom/sections/Statement.astro'
 import SectionHead from '~/components/laom/sections/SectionHead.astro'
+import Pill from '~/components/laom/Pill.astro'
 import HabitatsSection from '~/components/laom/sections/HabitatsSection.astro'
 import AudienceCards from '~/components/laom/sections/AudienceCards.astro'
 import MediaText from '~/components/laom/sections/MediaText.astro'
@@ -76,28 +77,16 @@ const L = (n: string) => `/images/laom/${n}.webp`
       ctaText="Découvrir le programme" ctaHref="/coliving/" />
   </div>
 
-  <!-- 3bis. LE MANIFESTE — ce en quoi on croit (texte d'Amandine, LaomLetter #13, repris tel quel) -->
+  <!-- 3bis. LE MANIFESTE — version courte : phrases d'Amandine reprises telles quelles (LaomLetter #13) → page manifeste -->
   <section animate-fade-in-up class="opacity-0 bg-[#412F1F] py-24 md:py-32">
-    <div class="max-w-2xl mx-auto px-6 md:px-10">
+    <div class="max-w-2xl mx-auto px-6 md:px-10 text-center">
       <SectionHead align="center" light={true} eyebrow="Manifeste" title="Ce en quoi" accent="on croit." size="text-4xl md:text-5xl xl:text-6xl" />
-      <div class="mt-12 space-y-6 text-lg leading-relaxed text-[#F2EBDB]/80 [&_strong]:text-[#F2EBDB] [&_strong]:font-semibold">
+      <div class="mt-10 space-y-6 text-lg leading-relaxed text-[#F2EBDB]/80 [&_strong]:text-[#F2EBDB] [&_strong]:font-semibold">
         <p>L'économie qu'on connaît depuis des décennies est vouée à disparaitre.</p>
         <p>En gros : elle <strong>prend à la terre, nous divise, nous sort de notre axe</strong>, de ce qui est bon pour nous et pour le vivant.</p>
-        <p>Et on a fini par se l'appliquer à nous-mêmes : <strong>on se traite comme une ressource à exploiter !</strong></p>
-        <p><strong>Résultat :</strong> on termine déprimés, en burn out et/ou en crise existentielle (ou tout ça à la fois)</p>
-        <p>À force de puiser sans jamais nourrir, on finit par épuiser l'essence même de ce qui nous fait vivre.</p>
-        <p>Un sol qu’on cultive sans renouveler sa fertilité finit par s’appauvrir.<br />Une équipe à qui l’on demande toujours plus sans nourrir les relations, la créativité et le sens finit par s’essouffler.<br />Et un humain qui donne, produit et performe sans prendre le temps de connecter à son alignement et à quelque chose de plus grand que lui finit par s’épuiser.</p>
-        <p>Et si on s’inspirait un peu plus du vivant ? Une forêt grandit, produit, nourrit et se régénère en permanence. Tout cela fait partie d’un même mouvement. Elle suit des cycles, elle a différents écosystèmes.</p>
-        <p>C’est cette logique qu’on cherche à incarner à LAOM, à trois niveaux :</p>
-        <ul class="space-y-5 list-disc pl-6 marker:text-[#F2EBDB]/50">
-          <li><strong>La terre</strong> : habiter autrement. Construire avec des matériaux naturels, locaux autant que possible (comme la paille du coin), cultiver en nourrissant les sols, préserver la biodiversité. Penser nos interventions comme une opportunité d’enrichir le vivant plutôt que de l’appauvrir.</li>
-          <li><strong>Les humains</strong> : créer des conditions de vie qui nous permettent de nous épanouir pleinement. Nourrir notre vitalité, notre créativité, la qualité de nos relations, notre connexion à nous-mêmes, aux autres et à la nature. Faire de notre énergie une richesse à cultiver plutôt qu’une ressource à exploiter.</li>
-          <li><strong>L’économie</strong> : réconcilier prospérité et qualité de vie. Créer de la richesse sans sacrifier notre temps, notre santé ou nos relations. Faire de l’entrepreneuriat, de l’argent, et de la technologie des leviers au service de notre liberté et de l’épanouissement du vivant, plutôt que l’inverse.</li>
-        </ul>
         <p>La véritable envie qu’on porte avec LAOM, c’est de contribuer à cette transition : <strong>passer d’une économie de l’extraction à une économie de la régénération.</strong></p>
-        <p>Une économie dans laquelle la prospérité humaine, économique et écologique se nourrissent mutuellement. Dans laquelle plus on crée, plus on enrichit le vivant en nous et à l'extérieur de nous.</p>
-        <p>Et LAOM, c’est notre manière d’expérimenter, d’incarner et de rendre tangible cette vision du monde.</p>
       </div>
+      <div class="mt-10"><Pill href="/manifeste/" variant="light">Lire le manifeste</Pill></div>
     </div>
   </section>
 
